@@ -3,6 +3,7 @@ There are two ways of adding new pattern, either by creating new item that will 
 
 ### Step 1: Draw texture
 For example, `assets/flags/blocktypes/banner.json` needs two 32x32 [grayscale textures](https://en.wikipedia.org/wiki/Grayscale).
+
 Other banners might require more, less or different sizes of textures.
 
 ### Step 2 (Variant 1): JSON patching
