@@ -22,13 +22,13 @@ somemod/textures/block/banner/grayscales/pattern/examplepattern/grayscale-bot.pn
         "op": "addmerge",
         "path": "/attributes/textures/topsymbol-examplepattern",
         "file": "flags:blocktypes/banner.json",
-        "value": { "base": "flags:block/banner/grayscales/pattern/examplepattern/{color}-top" }
+        "value": { "base": "somemod:block/banner/grayscales/pattern/examplepattern/{color}-top" }
     },
     {
         "op": "addmerge",
         "path": "/attributes/textures/botsymbol-examplepattern",
         "file": "flags:blocktypes/banner.json",
-        "value": { "base": "flags:block/banner/grayscales/pattern/examplepattern/{color}-bot" }
+        "value": { "base": "somemod:block/banner/grayscales/pattern/examplepattern/{color}-bot" }
     }
 ]
 ```
