@@ -6,27 +6,29 @@ For example, `assets/flags/blocktypes/banner.json` needs two 32x32 [grayscale te
 
 Other banners might require more, less or different sizes of textures.
 
+In this tutorial we will add `examplepattern` pattern.
+
 ### Step 2 (Variant 1): JSON patching
 
 First we need to add those grayscale textures to temporary folder, here we add two textures:
 ```
-somemod/textures/block/banner/grayscales/pattern/maester_abstract/grayscale-top.png
-somemod/textures/block/banner/grayscales/pattern/maester_abstract/grayscale-bot.png
+somemod/textures/block/banner/grayscales/pattern/examplepattern/grayscale-top.png
+somemod/textures/block/banner/grayscales/pattern/examplepattern/grayscale-bot.png
 ```
 
 ```json
 [
     {
         "op": "addmerge",
-        "path": "/attributes/textures/topsymbol-maester_abstract",
+        "path": "/attributes/textures/topsymbol-examplepattern",
         "file": "flags:blocktypes/banner.json",
-        "value": { "base": "flags:block/banner/grayscales/pattern/maester_abstract/{color}-top" }
+        "value": { "base": "flags:block/banner/grayscales/pattern/examplepattern/{color}-top" }
     },
     {
         "op": "addmerge",
-        "path": "/attributes/textures/botsymbol-maester_abstract",
+        "path": "/attributes/textures/botsymbol-examplepattern",
         "file": "flags:blocktypes/banner.json",
-        "value": { "base": "flags:block/banner/grayscales/pattern/maester_abstract/{color}-bot" }
+        "value": { "base": "flags:block/banner/grayscales/pattern/examplepattern/{color}-bot" }
     }
 ]
 ```
