@@ -10,7 +10,7 @@ In this tutorial we will add `examplepattern` pattern.
 
 ### Step 2 (Variant 1): JSON patching
 
-First we need to add those grayscale textures to temporary folder, here we add two textures:
+First we need to add those grayscale textures to temporary folder, here we add two textures for banner itself:
 ```
 somemod/textures/block/banner/grayscales/pattern/examplepattern/grayscale-top.png
 somemod/textures/block/banner/grayscales/pattern/examplepattern/grayscale-bot.png
