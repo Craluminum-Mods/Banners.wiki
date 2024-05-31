@@ -7,6 +7,30 @@ For example, `assets/flags/blocktypes/banner.json` needs two 32x32 [grayscale te
 Other banners might require more, less or different sizes of textures.
 
 ### Step 2 (Variant 1): JSON patching
+
+First we need to add those grayscale textures to temporary folder, here we add two textures:
+```
+somemod/textures/block/banner/grayscales/pattern/maester_abstract/grayscale-top.png
+somemod/textures/block/banner/grayscales/pattern/maester_abstract/grayscale-bot.png
+```
+
+```json
+[
+    {
+        "op": "addmerge",
+        "path": "/attributes/textures/topsymbol-maester_abstract",
+        "file": "flags:blocktypes/banner.json",
+        "value": { "base": "flags:block/banner/grayscales/pattern/maester_abstract/{color}-top" }
+    },
+    {
+        "op": "addmerge",
+        "path": "/attributes/textures/botsymbol-maester_abstract",
+        "file": "flags:blocktypes/banner.json",
+        "value": { "base": "flags:block/banner/grayscales/pattern/maester_abstract/{color}-bot" }
+    }
+]
+```
+
 TODO
 
 ### Step 2  (Variant 2): New item
