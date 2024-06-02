@@ -1,4 +1,3 @@
-# Adding new pattern
 There are two ways of adding new pattern, either by creating new item that will hold new patterns or patching existing "pattern holder" (look into `assets/flags/itemtypes/bannerpattern.json`).
 
 ### Step 1: Draw texture
