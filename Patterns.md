@@ -33,6 +33,7 @@ MC patterns:
 * Curly Border
 * Brick
 * Gradient (including inverted version)
+
 VS patterns:
 * Hansa (Fish)
 * Hansa (Keys)
@@ -45,6 +46,7 @@ VS patterns:
 * Elk
 * Falx (left and right)
 * Vintage Story logo
+
 Other patterns:
 * Checkered 2x4 (including inverted version)
 * Checkered 4x8 (including inverted version)
