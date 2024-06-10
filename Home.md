@@ -1,5 +1,7 @@
 ## Banners documentation
 
+[Contributors](https://github.com/Craluminum-Mods/Banners/wiki/Contributors)
+
 ### Mod Content
 - [Patterns](https://github.com/Craluminum-Mods/Banners/wiki/Patterns)
 - [Commands](https://github.com/Craluminum-Mods/Banners/wiki/Commands)
