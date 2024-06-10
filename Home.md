@@ -9,3 +9,8 @@
 
 ### Modding
 * [Adding new pattern](https://github.com/Craluminum-Mods/Banners/wiki/Adding-new-pattern)
+
+#### Source code for my previous flag mods
+* [FlagsReal](https://github.com/Craluminum-Mods/FlagsReal)
+* [FlagsCustom](https://github.com/Craluminum-Mods/FlagsCustom)
+* [FlagsMaterials](https://github.com/Craluminum-Mods/FlagsMaterials)
