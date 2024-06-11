@@ -3,7 +3,7 @@
 * [Contributors](https://github.com/Craluminum-Mods/Banners/wiki/Contributors)
 * [FAQ](https://github.com/Craluminum-Mods/Banners/wiki/FAQ)
 * [Useful tools](https://github.com/Craluminum-Mods/Banners/wiki/Useful-tools)
-* [Modding](https://github.com/Craluminum-Mods/Banners/wiki/Modding)
+### [Modding](https://github.com/Craluminum-Mods/Banners/wiki/Modding)
 
 ### Mod Content
 * [Patterns](https://github.com/Craluminum-Mods/Banners/wiki/Patterns)
