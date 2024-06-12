@@ -2,7 +2,7 @@
 
 Interact with a liquid container with some dye in active hand and a pattern in your offhand (0.1L per layer).
 
-By default you can apply max 14 patterns per banner (you can adjust it with [command](https://github.com/Craluminum-Mods/DanaTweaks/blob/c7f58d6ea3ae8b807a3e8fd0e80435af95800213/src/Systems/Core.cs#L86)).
+By default you can apply max 14 patterns per banner (you can adjust it with [command](https://github.com/Craluminum-Mods/Banners/wiki/Commands#worldconfig-bannerlayerslimit-number).
 
 If you find red dye too expensive, there is [mod that makes red dye much cheaper](https://mods.vintagestory.at/reddyefromberries).
 
