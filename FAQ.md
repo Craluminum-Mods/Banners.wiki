@@ -14,7 +14,7 @@ Interact with shears and pattern in offhand to cut a piece out of banner.
 ## How to remove last cutout?
 Interact with a shears and **empty offhand**.
 
-## How to copy patterns between banners?
+## How to copy patterns/cutouts between banners?
 
 Interact with banner on placed banner with same base colors.
 
