@@ -1,14 +1,18 @@
 ## How to apply patterns?
-
 Interact with a liquid container with some dye in active hand and a pattern in your offhand (0.1L per layer).
 
 By default you can apply max 14 patterns per banner (you can adjust it with [command](https://github.com/Craluminum-Mods/Banners/wiki/Commands#worldconfig-bannerlayerslimit-number).
 
 If you find red dye too expensive, there is [mod that makes red dye much cheaper](https://mods.vintagestory.at/reddyefromberries).
 
-## How to remove last pattern?
+## How to apply cutout?
+Interact with shears and pattern in offhand to cut a piece out of banner.
 
-Interact with a liquid container with some bleach (for example, water).\
+## How to remove last pattern?
+Interact with a liquid container with some bleach (for example, water) and empty offhand.
+
+## How to remove last cutout?
+Interact with a shears and empty offhand.
 
 ## How to copy patterns between banners?
 
