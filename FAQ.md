@@ -6,13 +6,13 @@ By default you can apply max 14 patterns per banner (you can adjust it with [com
 If you find red dye too expensive, there is [mod that makes red dye much cheaper](https://mods.vintagestory.at/reddyefromberries).
 
 ## How to remove last pattern?
-Interact with a liquid container with some bleach (for example, water) and empty offhand.
+Interact with a liquid container with some bleach (for example, water) and **empty offhand**.
 
 ## How to apply cutout?
 Interact with shears and pattern in offhand to cut a piece out of banner.
 
 ## How to remove last cutout?
-Interact with a shears and empty offhand.
+Interact with a shears and **empty offhand**.
 
 ## How to copy patterns between banners?
 
