@@ -8,6 +8,7 @@
 ### Mod Content
 * [Patterns](https://github.com/Craluminum-Mods/Banners/wiki/Patterns)
 * [Commands](https://github.com/Craluminum-Mods/Banners/wiki/Commands)
+* [Gallery](https://github.com/Craluminum-Mods/Banners/wiki/Gallery)
 
 ### Source code for my previous flag mods
 * [FlagsReal](https://github.com/Craluminum-Mods/FlagsReal)
