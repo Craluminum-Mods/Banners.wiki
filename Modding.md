@@ -43,4 +43,4 @@ TODO
 
 
 ### Step 3: Run command
-TODO
+Once steps 1 & 2 are done, we run `.flags gentex` command
