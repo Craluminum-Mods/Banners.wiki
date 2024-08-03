@@ -43,4 +43,4 @@ TODO
 
 
 ### Step 3: Run command
-Once steps 1 & 2 are done, we run `.flags gentex` command
+Once steps 1 & 2 are done, run `.flags gentex` command, put generated textures into somemod:block/banner/pattern/ folder (different than grayscales) and replace texture paths to your new textures
