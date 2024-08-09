@@ -3,6 +3,7 @@ By default you can apply max 14 patterns per banner (you can adjust it with [com
 
 ## How to apply patterns?
 Interact with a liquid container with some dye in active hand and a pattern in your offhand (0.1L per layer).
+
 If you find red dye too expensive, there is [mod that makes red dye much cheaper](https://mods.vintagestory.at/reddyefromberries).
 
 ## How to remove last pattern?
