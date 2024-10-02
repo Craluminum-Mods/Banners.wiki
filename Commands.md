@@ -1,4 +1,4 @@
-## `/flags genmc <syntax>`
+## `/flags genmc syntax`
 Minecraft to Vintage Story banner converter
 ## `.flags gentex`
 Generate textures (for modders)
