@@ -32,7 +32,8 @@ MC patterns:
 1. Border
 1. Curly Border
 1. Brick
-1. Gradient (including inverted version)
+1. Gradient
+1. Gradient (inverted)
 
 VS patterns:
 1. Hansa (Fish)
@@ -44,18 +45,25 @@ VS patterns:
 1. Drifter
 1. Eidolon
 1. Elk
-1. Falx (left and right)
+1. Falx (left)
+1. Falx (right)
 1. Vintage Story logo
 
 Other patterns:
-1. Checkered 2x4 (including inverted version)
-1. Checkered 4x8 (including inverted version)
-1. Checkered 5x10 (including inverted version)
-1. Checkered 8x16 (including inverted version)
+1. Checkered 2x4
+1. Checkered 2x4 (inverted)
+1. Checkered 4x8
+1. Checkered 4x8 (inverted)
+1. Checkered 5x10
+1. Checkered 5x10 (inverted)
+1. Checkered 8x16
+1. Checkered 8x16 (inverted)
 1. Small stripes (horizontal)
-1. Regular triangle (center top and center bottom). Two of them make "star of David"
+1. Regular triangle (center top). Both variants together make "star of David"
+1. Regular triangle (center bottom). Both variants together make "star of David"
 1. Circle large
-1. Crescent (right and left)
+1. Crescent (right)
+1. Crescent (left)
 1. Yin
 1. Yang
 1. Globe
@@ -67,4 +75,5 @@ Other patterns:
 1. Clubs
 1. Hearts
 1. Spades
-1. Lion (left and right)
+1. Lion (left)
+1. Lion (right)
